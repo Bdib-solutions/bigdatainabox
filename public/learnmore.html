@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spider Ag: there&rsquo;s always a moment for well-kept farm records</title>
+<meta name="description" content="Your organic plan, filled in on screen instead of a stack of printed forms, with your receipts, seed tags and input labels in one place, built up over the season. Ready when the inspector comes, and you decide who sees what.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f6f1e6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Spider Ag: there&rsquo;s always a moment for well-kept farm records">
+<meta property="og:description" content="Your organic plan and every record behind it in one place, built over the season, ready for inspection. You decide who sees what.">
+<meta property="og:image" content="/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f4a2c'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' font-weight='700' fill='%23f6f1e6' text-anchor='middle'%3ESA%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --paper: #f6f1e6; --card: #fffdf7; --ink: #23301f; --soft: #56604f; --green: #2f4a2c;
+    --leaf: #5b7f3a; --rule: #ddd3bd; --tab: #e9dfc8; --accent: #a8541f;
+    --serif: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 var(--sans); }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 0 20px; }
+  a { color: var(--green); }
+  h1, h2, h3 { font-family: var(--serif); color: var(--green); line-height: 1.2; margin: 0 0 .5em; }
+  h1 { font-size: clamp(30px, 8.4vw, 44px); letter-spacing: -.01em; }
+  h2 { font-size: 26px; }
+  h3 { font-size: 18px; margin-bottom: .25em; }
+  p { margin: 0 0 1em; }
+  .moments { font: 600 19px/1.45 var(--serif); color: var(--ink); margin-bottom: .8em; }
+  .lede { font-size: 18.5px; color: var(--soft); }
+  section { padding: 40px 0; border-top: 1px solid var(--rule); }
+  .eyebrow { font: 600 12px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+
+  /* header and hero */
+  header { padding: 18px 0 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+  .visit { font-size: 15px; font-weight: 600; padding: 8px 0; }
+  .wordmark { font: 700 22px/1 var(--serif); color: var(--green); text-decoration: none; letter-spacing: -.01em; }
+  .wordmark span { color: var(--leaf); }
+  .hero { padding: 26px 0 36px; border-top: 0; }
+  .btn { display: block; width: 100%; text-align: center; background: var(--green); color: #fff; font: 600 18px/1 var(--sans);
+         padding: 18px 20px; border-radius: 12px; text-decoration: none; border: 0; cursor: pointer; }
+  .btn.line { background: transparent; color: var(--green); box-shadow: inset 0 0 0 2px var(--green); }
+  .btn:active { transform: translateY(1px); }
+
+  /* paper section */
+  .paper-list { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 10px; }
+  .paper-list li { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 12px 14px; display: grid; gap: 2px; }
+  .paper-list .from { color: var(--soft); font-size: 15px; text-decoration: line-through; text-decoration-color: var(--accent); }
+  .paper-list .to { font-weight: 600; }
+
+  /* season timeline */
+  .season { list-style: none; padding: 0; margin: 20px 0 0; position: relative; }
+  .season::before { content: ""; position: absolute; left: 15px; top: 8px; bottom: 8px; width: 2px; background: var(--rule); }
+  .season li { position: relative; padding: 0 0 22px 48px; }
+  .season li:last-child { padding-bottom: 0; }
+  .season .dot { position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--card);
+                 border: 2px solid var(--leaf); color: var(--green); font: 700 15px/28px var(--serif); text-align: center; }
+  .season .when { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--leaf); }
+  .season .key .dot { background: var(--green); color: #fff; border-color: var(--green); }
+  .callout { background: var(--card); border-left: 4px solid var(--accent); padding: 14px 16px; border-radius: 0 10px 10px 0; margin-top: 22px; }
+
+  /* control */
+  .two { display: grid; gap: 12px; margin-top: 16px; }
+  .panel { background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 16px; }
+  .panel p:last-child { margin: 0; }
+
+  /* certifier */
+  .checks { list-style: none; padding: 0; margin: 16px 0 0; }
+  .checks li { padding: 8px 0 8px 30px; position: relative; border-bottom: 1px dashed var(--rule); }
+  .checks li:last-child { border-bottom: 0; }
+  .checks li::before { content: ""; position: absolute; left: 2px; top: 13px; width: 14px; height: 8px; border-left: 2.5px solid var(--leaf);
+                       border-bottom: 2.5px solid var(--leaf); transform: rotate(-45deg); }
+
+  /* proof: the folder */
+  .folder { margin-top: 18px; }
+  .tabs { display: flex; gap: 4px; }
+  .tabs span { background: var(--tab); border: 1px solid var(--rule); border-bottom: 0; border-radius: 8px 8px 0 0; padding: 6px 12px;
+               font-size: 13px; color: var(--soft); }
+  .tabs span:first-child { background: var(--card); color: var(--green); font-weight: 600; }
+  .inside { background: var(--card); border: 1px solid var(--rule); border-radius: 0 12px 12px 12px; padding: 6px 16px; }
+  .stat { display: flex; gap: 14px; align-items: baseline; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+  .stat:last-child { border-bottom: 0; }
+  .stat b { font: 700 30px/1 var(--serif); color: var(--green); min-width: 64px; }
+  .stat b.word { font-size: 19px; }
+  .aff { font-size: 14px; color: var(--soft); margin-top: 16px; }
+
+  /* form */
+  form { display: grid; gap: 14px; margin-top: 18px; }
+  label { font-weight: 600; font-size: 15px; display: grid; gap: 6px; }
+  input, select { font: 17px var(--sans); padding: 14px; border: 1.5px solid var(--rule); border-radius: 10px; background: #fff; color: var(--ink); width: 100%; }
+  input:focus, select:focus { outline: 2px solid var(--leaf); border-color: var(--leaf); }
+  .hint { font-weight: 400; font-size: 13.5px; color: var(--soft); }
+  .done { display: none; background: var(--card); border: 1px solid var(--leaf); border-radius: 12px; padding: 18px; }
+  .err { color: var(--accent); font-size: 14.5px; display: none; }
+
+  /* not organic */
+  .other { background: var(--green); color: #eef2e6; border-radius: 18px; padding: 32px 22px; margin: 8px 0 0; font-size: 18px; }
+  .other h2 { color: #fff; }
+  .other a.btn { background: var(--paper); color: var(--green); }
+
+  .aside { display: block; margin-top: 18px; padding: 12px 14px; border: 1.5px dashed var(--leaf); border-radius: 10px;
+           color: var(--green); text-decoration: none; font-size: 15.5px; background: rgba(91,127,58,.06); }
+  .aside b { color: var(--green); }
+  .aside span { color: var(--leaf); font-weight: 600; white-space: nowrap; }
+  .other .eyebrow { font-size: 14px; color: #e6c9a0; }
+  .other h2 { font-size: clamp(28px, 7.4vw, 36px); }
+  .other ul { margin: 0 0 20px; padding-left: 20px; }
+  .other li { margin-bottom: 6px; }
+  .osp { margin-top: 16px; background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 4px 16px; }
+  .osp-row { display: grid; gap: 2px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+  .osp-row:last-child { border-bottom: 0; }
+  .osp-was { font-size: 14px; color: var(--soft); text-decoration: line-through; text-decoration-color: var(--accent); }
+  .osp-now { font-weight: 600; color: var(--green); }
+  .allwedo { font-weight: 600; color: var(--green); }
+  .turn { background: var(--card); border: 1px solid var(--rule); border-radius: 16px; padding: 26px 20px; margin-bottom: 8px; }
+  .turn h2 { margin-bottom: 18px; }
+  .turn + section { border-top: 0; }
+  footer { padding: 36px 0 48px; font-size: 14.5px; color: var(--soft); }
+  .try { margin-top: 28px; }
+  .try p { margin-bottom: 14px; }
+  .done .btn { margin-top: 4px; }
+  .powered { display: inline-flex; align-items: center; gap: 12px; margin: 8px 0 18px; color: var(--soft); text-decoration: none; }
+  .powered b { color: var(--green); text-decoration: underline; }
+  .powered img { width: 72px; height: 52px; object-fit: cover; }
+  .placeholder { background: #fbe9c8; padding: 0 4px; border-radius: 3px; }
+
+  @media (min-width: 700px) {
+    body { font-size: 18px; }
+    .two { grid-template-columns: 1fr 1fr; }
+    .btn { display: inline-block; width: auto; padding: 18px 30px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header><div class="wordmark">Spider<span>Ag</span></div><a class="visit" href="https://www.bdibsolutions.com/spider-ag" data-out="header" data-ev="visit_spiderag">Visit Spider Ag</a></header>
+
+  <!-- 1. Hero -->
+  <section class="hero" id="top">
+    <h1>There&rsquo;s always a moment for well-kept farm records.</h1>
+    <p class="moments">An inspection. A crop damage claim. A buyer asking where something was grown. The moment always comes.</p>
+    <p class="lede">Your organic plan, filled in on screen instead of a stack of printed forms, with your receipts, seed tags and input labels in one place, built up over the season. Ready when the inspector comes, and you decide who sees what.</p>
+    <a class="btn" href="#walkthrough" data-ev="cta_hero">Book a 20-minute walkthrough</a>
+    <a class="aside" href="#not-organic" data-ev="aside_hero"><b>Not an organic farm?</b> You benefit from well-organized records too. <span>See how &darr;</span></a>
+  </section>
+
+  <!-- 2. The problem -->
+  <section>
+    <div class="eyebrow">Sound familiar</div>
+    <h2>But who has time to keep it all organized?</h2>
+    <p class="allwedo">Spider Ag helps you gather and sort your farm records fast, field by field. That&rsquo;s all we do.</p>
+    <p>The records exist. They are in a truck console, a receipt box, a phone full of photos and somebody&rsquo;s memory. So when the moment comes, you hunt for the seed tag, the label, the date the compost went down.</p>
+  </section>
+
+  <!-- 2b. Turn -->
+  <section class="turn">
+    <h2>Let Spider Ag streamline your farm record collection and management.</h2>
+    <a class="btn" href="#walkthrough" data-ev="cta_turn">Book a 20-minute walkthrough</a>
+  </section>
+
+  <!-- 3. The OSP off paper -->
+  <section>
+    <div class="eyebrow">Your Organic System Plan</div>
+    <h2>The plan, off paper.</h2>
+    <p>Today the plan means printing a thick packet of PDF forms, filling it in by hand, and starting over next year.</p>
+    <div class="osp">
+      <div class="osp-row"><span class="osp-was">Print the packet</span><span class="osp-now">Answer the questions on screen, on your phone or computer</span></div>
+      <div class="osp-row"><span class="osp-was">Rewrite it every year</span><span class="osp-now">Last year&rsquo;s answers carry forward. Update what changed.</span></div>
+      <div class="osp-row"><span class="osp-was">Hope nothing is missing</span><span class="osp-now">See what is still blank before you file</span></div>
+      <div class="osp-row"><span class="osp-was">Copy it onto their form</span><span class="osp-now">Your answers fill your certifier&rsquo;s own form, in their order and numbering</span></div>
+    </div>
+  </section>
+
+  <!-- 4. Lose the paper -->
+  <section>
+    <div class="eyebrow">Lose the paper</div>
+    <h2>Then the rest of the pile.</h2>
+    <p>Every piece of paper the inspection asks for has a place, kept with the field and crop it belongs to, captured when it happens instead of found later.</p>
+    <ul class="paper-list">
+      <li><span class="from">Receipt box</span><span class="to">Purchases with the field they went on</span></li>
+      <li><span class="from">Seed tags in a drawer</span><span class="to">Seed records with the planting</span></li>
+      <li><span class="from">Label photos somewhere</span><span class="to">Input labels next to the input</span></li>
+    </ul>
+    <a class="aside" href="#not-organic" data-ev="aside_paper"><b>Any farm has a receipt box.</b> Spider Ag works for conventional operations too. <span>How &darr;</span></a>
+  </section>
+
+  <!-- 4. How it works, as the season runs -->
+  <section>
+    <div class="eyebrow">How it works</div>
+    <h2>Built over the season, not in a panic at the end.</h2>
+    <ol class="season">
+      <li><span class="dot">1</span><div class="when">Winter</div><h3>Map your ground</h3><p>Fields, buffers, storage and equipment, entered once and carried forward each year.</p></li>
+      <li class="key"><span class="dot">2</span><div class="when">Before planting</div><h3>File the plan</h3><p>Your Organic System Plan, digitized and filled onto your certifier&rsquo;s own form, in their order and numbering.</p></li>
+      <li><span class="dot">3</span><div class="when">The season</div><h3>Records land against the plan</h3><p>Seed, inputs, harvest and sales are kept as they happen, next to what the plan said would happen.</p></li>
+      <li><span class="dot">4</span><div class="when">Inspection</div><h3>The packet is already built</h3><p>Plan, records and documents, organized the way the inspector works through them.</p></li>
+    </ol>
+    <p class="callout"><strong>Why the plan comes first:</strong> each later record is checked against what you filed. Gaps show up in June, not the week before the inspector arrives.</p>
+  </section>
+
+  <!-- 5. Control -->
+  <section>
+    <div class="eyebrow">Your records, your call</div>
+    <h2>You control what gets seen, and by whom.</h2>
+    <p>Keeping it all in one place does not mean showing it to all.</p>
+    <div class="two">
+      <div class="panel"><h3>Your certifier</h3><p>Receives the plan you file. Not your drafts, and not the notes you kept along the way.</p></div>
+      <div class="panel"><h3>Your inspector</h3><p>Sees the filed packet. They see more only when you choose to share it.</p></div>
+    </div>
+  </section>
+
+  <!-- 6. Certifiers -->
+  <section>
+    <div class="eyebrow">For certifier staff</div>
+    <h2>Filings that arrive ready to review.</h2>
+    <ul class="checks">
+      <li>The plan arrives on your own form, complete, in your question order.</li>
+      <li>See where each farm stands: filed, accepted, changes asked for.</li>
+      <li>Accept a plan or ask for changes on the farm&rsquo;s page.</li>
+      <li>Inspectors get the packet before the visit. Their worksheet works offline.</li>
+    </ul>
+  </section>
+
+  <!-- 7. Proof -->
+  <section>
+    <div class="eyebrow">Real and running</div>
+    <h2>What&rsquo;s inside, today.</h2>
+    <div class="folder">
+      <div class="tabs"><span>The plan</span><span>Records</span><span>Packet</span></div>
+      <div class="inside">
+        <div class="stat"><b>209</b><span>plan questions, matched to USDA&rsquo;s organic rules</span></div>
+        <div class="stat"><b>163</b><span>numbered fields filled onto a certifier&rsquo;s own form</span></div>
+        <div class="stat"><b>16</b><span>kinds of farm record, from field history to seed lots and sales</span></div>
+        <div class="stat"><b>3</b><span>certifier profiles live: MOSA, IDALS and EcoCert. The next one is set up, not rebuilt.</span></div>
+        <div class="stat"><b>6</b><span>modules running, from the plan to the inspection report</span></div>
+        <div class="stat"><b class="word">Offline</b><span>in the field, and catches up when a connection returns</span></div>
+      </div>
+    </div>
+    <p class="aff">Spider Ag works with USDA, BioConnect Iowa, IEDA and the Iowa State University Startup Factory.</p>
+    <div class="try">
+      <h3>Ready to try it yourself?</h3>
+      <p>Free for 14 days. No credit card needed.</p>
+      <a class="btn line" href="https://www.bdibsolutions.com/pricing-sign-up" data-out="trial" data-ev="trial_proof">Start your 14-day free trial</a>
+    </div>
+  </section>
+
+  <!-- 8. Book -->
+  <section id="walkthrough">
+    <div class="eyebrow">Next step</div>
+    <h2>See it on your own operation.</h2>
+    <p>We know switching how you keep records is real work. Twenty minutes on your farm, with your certifier&rsquo;s plan, is the quickest way to tell whether it is worth it.</p>
+    <form id="book" novalidate>
+      <label>Name <input name="name" autocomplete="name" required></label>
+      <label>Email <input name="email" type="email" autocomplete="email" inputmode="email" required></label>
+      <label>Your certifier <span class="hint">So we know whether your certifier&rsquo;s plan is already set up.</span>
+        <select name="certifier" required>
+          <option value="">Choose one</option>
+          <option>MOSA</option>
+          <option>IDALS (Iowa Department of Agriculture)</option>
+          <option>EcoCert</option>
+          <option>Another certifier</option>
+          <option>Not certified yet</option>
+          <option>I work for a certifier</option>
+          <option>Not an organic farm</option>
+        </select>
+      </label>
+      <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+      <input type="hidden" name="src">
+      <p class="err" id="err">Please fill in your name, a valid email and your certifier.</p>
+      <button class="btn" type="submit" id="send">Book my walkthrough</button>
+    </form>
+    <div class="done" id="done">
+      <h3>Thanks, you&rsquo;re on the list.</h3>
+      <p id="done-next">We&rsquo;ll email you within a day to set a time.</p>
+      <p>While you wait, you can create your account. It is free for 14 days.</p>
+      <a class="btn line" href="https://www.bdibsolutions.com/pricing-sign-up" data-out="thanks" data-ev="trial_thanks">Create your account</a>
+    </div>
+  </section>
+
+  <!-- 9. Not organic -->
+  <section style="border-top:0;padding-top:8px" id="not-organic">
+    <div class="other">
+      <div class="eyebrow">Not an organic farm?</div>
+      <h2>Your records are worth keeping in one place too.</h2>
+      <p>Fields, inputs, harvest and the photos to go with them, kept by season and easy to find years later. When you need to show what was planted where, and when, the record is already there.</p>
+      <ul>
+        <li>Crop damage from hail, flood or drift</li>
+        <li>A buyer or a landlord asking for a field&rsquo;s history</li>
+        <li>Next season&rsquo;s plan, from this season&rsquo;s real numbers</li>
+      </ul>
+      <p>Tell us about your operation, and we&rsquo;ll show you how Spider Ag can help you too.</p>
+      <a class="btn" href="#walkthrough" data-ev="cta_not_organic" onclick="document.querySelector('select[name=certifier]').value='Not an organic farm'">Tell us about your operation</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>Rather not fill in a form? Email <a href="mailto:info@bdibsolutions.com" data-ev="contact_email">info@bdibsolutions.com</a> or call <a href="tel:+15153296652" data-ev="contact_phone" style="white-space:nowrap">515.329.6652</a>.</p>
+    <a class="powered" href="https://www.bdibsolutions.com/" data-out="footer" data-ev="powered_by"><img src="/bdib-logo.png" alt="" width="72" height="52"><span>Powered by <b>BDiB Solutions</b></span></a>
+    <p>Certification decisions are made by your certifier.</p>
+  </footer>
+</div>
+
+<script>
+  // Settings: fill these once Sree confirms them.
+  var FORM_ENDPOINT = "";   // the Google Apps Script web app URL (landing/apps-script.gs)
+  var BOOKING_URL = "";     // the Google Calendar booking page; when set, the thanks message links to it
+
+
+  function track(name, data) { if (window.va) window.va("event", { name: name, data: data }); }
+  var params = new URLSearchParams(location.search);
+  var src = params.get("src") || "direct";
+  document.querySelector("input[name=src]").value = src;
+  // One listener for every tagged link, including the booking link added after the form is sent.
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest("[data-ev]");
+    if (a) track(a.dataset.ev, { src: src });
+  });
+  // Links to the main site carry the card's tag, so BDiB's own analytics can count them too.
+  document.querySelectorAll("[data-out]").forEach(function (a) {
+    var u = new URL(a.href);
+    u.searchParams.set("utm_source", "learnmore");
+    u.searchParams.set("utm_medium", a.dataset.out);
+    u.searchParams.set("utm_campaign", src);
+    a.href = u.href;
+  });
+
+  document.getElementById("book").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var f = e.target, data = new FormData(f);
+    var ok = data.get("name").trim() && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(data.get("email").trim()) && data.get("certifier");
+    document.getElementById("err").style.display = ok ? "none" : "block";
+    if (!ok || data.get("website")) return;
+    var btn = document.getElementById("send");
+    btn.disabled = true; btn.textContent = "Sending...";
+    var finish = function () {
+      f.style.display = "none";
+      var done = document.getElementById("done");
+      if (BOOKING_URL) document.getElementById("done-next").innerHTML = 'Pick a time that suits you: <a href="' + BOOKING_URL + '" data-ev="booking_open">choose a slot</a>.';
+      done.style.display = "block";
+      track("walkthrough_request", { src: src, certifier: data.get("certifier") });
+    };
+    if (!FORM_ENDPOINT) {
+      // Review build: no endpoint yet, so open an email with the details instead of pretending to send.
+      var body = "Name: " + data.get("name") + "\nEmail: " + data.get("email") + "\nCertifier: " + data.get("certifier") + "\nSource: " + src;
+      location.href = "mailto:info@bdibsolutions.com?subject=" + encodeURIComponent("Spider Ag walkthrough request") + "&body=" + encodeURIComponent(body);
+      finish(); return;
+    }
+    fetch(FORM_ENDPOINT, { method: "POST", body: new URLSearchParams(data) })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); finish(); })
+      .catch(function () { btn.disabled = false; btn.textContent = "Book my walkthrough"; document.getElementById("err").textContent = "That did not go through. Please try again, or email us below."; document.getElementById("err").style.display = "block"; });
+  });
+</script>
+</body>
+</html>
